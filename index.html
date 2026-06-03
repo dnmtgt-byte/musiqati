@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>موسيقاتي</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div style="position:relative">
+<img src="navbar.png" width="100%">
+<div style="position:absolute; top:0; left:0; width:100%; height:100%; display:flex; flex-direction:row-reverse">
+<a href="#" onclick="showPage('صفحة الرئيسية');return false" style="flex:1; display:block; opacity:0"></a>
+<a href="#" onclick="showPage('متجر');return false" style="flex:1; display:block; opacity:0"></a>
+<a href="#" onclick="showPage('هدايا');return false" style="flex:1; display:block; opacity:0"></a>
+<a href="#" onclick="showPage('من نحن');return false" style="flex:1; display:block; opacity:0"></a>
+<a href="#" onclick="showPage('عروض خاصة');return false" style="flex:1; display:block; opacity:0"></a>
+<a href="#" onclick="showPage('سلة');return false" style="flex:1; display:block; opacity:0"></a>
+<a href="#" onclick="showPage('اتصل بنا');return false" style="flex:0.5; display:block; opacity:0"></a>
+</div>
+</div>
+
+<div id="صفحة الرئيسية">
+<h1>موسيقاتي</h1>
+<p>اهلا وسهلا بموقعنا</p>
+<p>نبيع الات موسيقية بالاردن </p>
+<img src="bitmap.png" width="130">
+<br><br>
+
+</div>
+
+<div id="متجر" style="display:none">
+<h1>المتجر</h1>
+<p>كل الالات الموسيقية هنا</p>
+<img src="GIF.gif" width="280"><br><br>
+<table border="1" cellpadding="10">
+<tr>
+<td align="center"><img src="images.png" width="120"><br>ترومبيت<br><b class="price">220 دينار</b><br><button onclick="add(this,'ترومبيت',220)">اضف للسلة</button></td>
+<td align="center"><img src="sss.png" width="120"><br>قيتارة<br><b class="price">85 دينار</b><br><button onclick="add(this,'قيتارة',85)">اضف للسلة</button></td>
+<td align="center"><img src="67676.webp" width="120"><br>عود اكتروني<br><b class="price">390 دينار</b><br><button onclick="add(this,'عود اكتروني',390)">اضف للسلة</button></td>
+<td align="center"><img src="242.webp" width="120"><br>بيانو<br><b class="price">149 دينار</b><br><button onclick="add(this,'بيانو',149)">اضف للسلة</button></td>
+<td align="center"><img src="676.webp" width="120"><br>ساكسوفون<br><b class="price">360 دينار</b><br><button onclick="add(this,'ساكسوفون',360)">اضف للسلة</button></td>
+<td align="center"><img src="676767.webp" width="120"><br>قيتار اكتروني<br><b class="price">390 دينار</b><br><button onclick="add(this,'قيتار اكتروني',390)">اضف للسلة</button></td>
+<td align="center"><img src="R.jpg" width="120"><br>عود شرقي<br><b class="price">180 دينار</b><br><button onclick="add(this,'عود شرقي',180)">اضف للسلة</button></td>
+<td align="center"><img src="6767.webp" width="120"><br>دراميز<br><b class="price">390 دينار</b><br><button onclick="add(this,'دراميز',390)">اضف للسلة</button></td>
+</tr>
+</table>
+</div>
+
+<div id="هدايا" style="display:none">
+ <h1>الهدايا </h1>
+ <p>اشتري منتج وخد هدية مجانا</p>
+ <br>
+ <table border="1" cellpadding="15">
+<tr>
+ <td align="center"><img src="R.jpg" width="110"><br><b>اشتري عود شرقي</b><br><b class="price">180 دينار</b><br><b class="مجانا">+ ريشة مجانا </b></td>
+ <td align="center"><img src="sss.png" width="110"><br><b>اشتري قيتارة</b><br><b class="price">85 دينار</b><br><b class="مجانا">+ حقيبة مجانا </b></td>
+ <td align="center"><img src="images.png" width="110"><br><b>اشتري ترومبيت</b><br><b class="price">220 دينار</b><br><b class="مجانا">+ تنظيف مجاني </b></td>
+ <td align="center"><img src="6767.webp" width="110"><br><b>اشتري دراميز</b><br><b class="price">390 دينار</b><br><b class="مجانا">+ عصايات مجانا </b></td>
+<td align="center"><img src="242.webp" width="110"><br><b>اشتري بيانو</b><br><b class="price">149 دينار</b><br><b class="مجانا">+ كتاب تعليمي مجاني </b></td>
+<td align="center"><img src="676.webp" width="110"><br><b>اشتري ساكسوفون</b><br><b class="price">360 دينار</b><br><b class="مجانا">+ حقيبة مجانا </b></td>
+<td align="center"><img src="67676.webp" width="110"><br><b>اشتري عود اكتروني</b><br><b class="price">390 دينار</b><br><b class="مجانا">+ كيبل مجاني </b></td>
+<td align="center"><img src="676767.webp" width="110"><br><b>اشتري قيتار اكتروني</b><br><b class="price">390 دينار</b><br><b class="مجانا">+ بيك مجاني </b></td>
+</tr>
+
+</table>
+</div>
+
+<div id="عروض خاصة" style="display:none">
+<h1>العروض الخاصة </h1>
+<p>عروض وخصومات</p>
+<br>
+<table border="1" cellpadding="15">
+<tr>
+<td align="center"><img src="sss.png" width="120"><br>قيتارة<br><strike>113</strike> <b class="price">85 دينار</b><br><button onclick="add(this,'قيتارة',85)">اشتري</button></td>
+<td align="center"><img src="images.png" width="120"><br>ترومبيت<br><strike>290</strike> <b class="price">220 دينار</b><br><button onclick="add(this,'ترومبيت',220)">اشتري</button></td>
+<td align="center"><img src="676.webp" width="120"><br>ساكسوفون<br><strike>450</strike> <b class="price">315 دينار</b><br><button onclick="add(this,'ساكسوفون',315)">اشتري</button></td>
+<td align="center"><img src="242.webp" width="120"><br>بيانو<br><strike>200</strike> <b class="price">149 دينار</b><br><button onclick="add(this,'بيانو',149)">اشتري</button></td>
+<td align="center"><img src="R.jpg" width="120"><br>عود شرقي<br><strike>250</strike> <b class="price">180 دينار</b><br><button onclick="add(this,'عود شرقي',180)">اشتري</button></td>
+<td align="center"><img src="6767.webp" width="120"><br>دراميز<br><strike>500</strike> <b class="price">390 دينار</b><br><button onclick="add(this,'دراميز',390)">اشتري</button></td>
+</tr>
+</table>
+</div>
+
+<div id="من نحن" style="display:none">
+<h1>من نحن</h1>
+<img src="bitmap.png" width="120"><br><br>
+<p>اسم الشركة: موسيقاتي</p>
+<p>بدانا من عمان الاردن</p>
+<p>لدينا افضل الالات</p>
+<p>لدينا افضل الخدمة</p>
+<br>
+
+</div>
+
+<div id="سلة" style="display:none">
+<h1>سلة المشتريات</h1>
+<p id="cart-empty" class="gray"</p>
+<div id="cart-items"></div>
+<br>
+<button onclick="showPage('متجر')">روح للمتجر</button>
+<button id="buy-btn" style="display:none" onclick="alert('تم الطلب! شكرا')">اتمام الشراء</button>
+</div>
+<script>
+var cart = []
+function add(btn, name, price) {
+cart.push(name + ' - ' + price + ' دينار')
+refreshCart()
+}
+function del(i) {
+cart.splice(i, 1)
+refreshCart()
+}
+function refreshCart() {
+var empty = document.getElementById('cart-empty')
+var items = document.getElementById('cart-items')
+var buy = document.getElementById('buy-btn')
+empty.style.display = cart.length ? 'none' : 'block'
+buy.style.display = cart.length ? 'inline' : 'none'
+items.innerHTML = cart.map(function(x,i){ return '<p>' + x + ' <button onclick="del('+i+')">حذف</button></p>' }).join('')
+}
+function showPage(id) {
+['صفحة الرئيسية','متجر','هدايا','عروض خاصة','من نحن','سلة','اتصل بنا'].forEach(function(p){
+document.getElementById(p).style.display = p==id ? 'block' : 'none'
+})
+window.scrollTo(0,0)
+}
+</script>
+<div id="اتصل بنا" style="display:none">
+<h1>تواصل معنا </h1>
+<p>عمان الاردن</p>
+<p>+0000000000</p>
+<p>awtw177@gmail.com</p>
+<br>
+الاسم: <input type=<br><br>
+الايميل: <input type=><br><br>
+الرسالة:<br>
+<textarea rows="4" cols="35"></textarea><br><br>
+<button onclick="alert('تم ارسال رسالتك شكرا')">ارسل</button>
+</div>
+</body>
+</html>
